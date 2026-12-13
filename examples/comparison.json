@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "workload": "tracepair-mlp-v1",
+  "fixture_sha256": "1759e758c3b46d6cad878328a60d61e7bb457c2796c91f86069a4e3460a1c7e4",
+  "ok": true,
+  "status": "within_tolerance",
+  "reference": "cpu",
+  "gpu_backend": "cuda-driver",
+  "atol": 1e-05,
+  "rtol": 1e-05,
+  "elements": 1024,
+  "outside_tolerance": 0,
+  "affected_samples": [],
+  "index_base": 0,
+  "max_abs_error": 0.0,
+  "max_abs_position": {
+    "sample": 0,
+    "class": 0
+  },
+  "max_rel_error_nonzero_cpu": 0.0,
+  "nonzero_gpu_at_zero_cpu": 0,
+  "argmax_tie_break": "first class",
+  "argmax_mismatches": 0,
+  "argmax_changes": [],
+  "warnings": [],
+  "scope": "Numerical comparison only. Fixture digests and device labels are self-reported. No execution is authenticated."
+}
